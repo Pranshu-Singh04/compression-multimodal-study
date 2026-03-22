@@ -116,7 +116,8 @@ def evaluate_vqa(
             
             prompt = f"USER: <image>\n{question}\nASSISTANT:"
             
-            inputs = processor(prompt, image, return_tensors="pt")
+            # FIXED — text and image passed as named arguments
+            inputs = processor(text=prompt, images=image, return_tensors="pt")
             inputs = {k: v.to(model.device) for k, v in inputs.items()}
             
             with torch.no_grad():
