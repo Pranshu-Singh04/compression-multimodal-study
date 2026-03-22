@@ -1,40 +1,25 @@
-__pycache__/
-*.py[cod]
-*.so
-.Python
-env/
-venv/
-
-data/raw/
-data/processed/
-*.h5
-*.pkl
-
-models/pretrained/
-models/compressed/
-*.bin
-*.safetensors
-
-results/checkpoints/
-*.log
-
-.ipynb_checkpoints/
-
-.vscode/
-.idea/
-
-.DS_Store
-
-
+# Virtual environment
 compression_env/
+
+# Datasets — NEVER commit these, they go on Google Drive
 shared/data/
-llava-work/results/
-clip-work/results/
-blip-work/results/
+*.arrow
+*.parquet
+
+# Model weights
 *.bin
 *.safetensors
 *.pt
 *.pth
+*.ckpt
+
+# Results — sync via Drive
+llava-work/results/
+clip-work/results/
+blip-work/results/
+
+# Python
 __pycache__/
 *.pyc
+.cache/
 .DS_Store
