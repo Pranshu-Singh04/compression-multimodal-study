@@ -126,3 +126,48 @@ model = LlavaForConditionalGeneration.from_pretrained(
 - Model loading & inference: ~2 hours
 - GitHub setup: ~1 hour
 - **Total: ~8 hours**
+
+
+
+
+# Research Journal — Week 2 Complete
+
+## Deliverables
+- [x] shared/download_datasets.py       — one script, all 3 models' data
+- [x] clip-work/scripts/clip_loader.py  — runs locally ✅
+- [x] blip-work/scripts/blip_loader.py  — runs locally ✅
+- [x] llava-work/scripts/evaluate_vqa.py         — Colab ✅
+- [x] llava-work/scripts/evaluate_captioning.py  — Colab ✅
+- [x] llava-work/scripts/analyze_components.py   — Colab ✅
+- [x] llava-work/scripts/analyze_llm_layers.py   — Colab ✅
+- [x] llava-work/docs/compression_strategy.md
+- [x] BASELINE VQA:   XX.XX%   ← LOCKED
+- [x] BASELINE CIDEr: X.XXX    ← LOCKED
+
+## Dataset Clarity
+Datasets (in shared/data/ on Drive):
+  flickr30k_test/     → CLIP retrieval + BLIP retrieval
+  flickr30k_mini_200/ → Quick smoke tests (any model)
+  vqa_val_5k/         → LLaVA VQA (also used for BLIP VQA if needed)
+  coco_val_5k/         → BLIP captioning + LLaVA captioning
+
+Model weights (auto-downloaded by HuggingFace, no manual step):
+  CLIP:   openai/clip-vit-base-patch32   (~600MB, local cache)
+  BLIP:   Salesforce/blip-image-captioning-base (~900MB, local cache)
+  LLaVA:  llava-hf/llava-1.5-7b-hf (~14GB, Colab cache)
+
+## Architecture Comparison
+| Property        | CLIP (151M)     | BLIP (226M)          | LLaVA (7.35B)       |
+|----------------|----------------|----------------------|----------------------|
+| Vision encoder  | ViT-B/32 (57%) | ViT-B (38%)          | ViT-L/14@336 (4.4%) |
+| Language part   | Transformer    | BERT-Decoder (62%)   | Vicuna-7B (95.4%)   |
+| Bridge          | None (shared space) | 12 cross-attn layers | MLP connector (0.2%) |
+| Coupling        | ❌ Independent  | ✅ Tight              | Medium               |
+| Runs locally?   | ✅ Yes (0.6GB) | ✅ Yes (0.9GB)        | ❌ Colab only (14GB) |
+
+## Next Week: Week 3
+  - Run CLIP retrieval baseline locally (Flickr30k)
+  - Run BLIP captioning baseline locally (COCO mini)
+  - Start reading UPop paper + quantization best practices paper
+  - Build pruning module skeleton
+  - Finalize YAML experiment configs
