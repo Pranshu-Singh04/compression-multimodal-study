@@ -25,12 +25,7 @@ results/checkpoints/
 
 .DS_Store
 
-# Open .gitignore and make sure these are in it
-code .gitignore
-```
 
-Add these lines if missing:
-```
 compression_env/
 shared/data/
 llava-work/results/
