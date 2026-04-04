@@ -1,84 +1,53 @@
+# llava-work/scripts/run_baseline_experiments.sh
 #!/bin/bash
 
-# Master script to run baseline experiments with full logging
+# Usage: bash run_baseline_experiments.sh
+# Runs preflight → VQA eval → Captioning eval, fully logged.
+# Change MODEL_PATH for compression experiments in Weeks 4-7.
+
+set -e
 
 TIMESTAMP=$(date +"%Y%m%d_%H%M%S")
-LOG_DIR="../logs"
-mkdir -p $LOG_DIR
+DRIVE="/content/drive/MyDrive/vlm_compression"
+SCRIPTS="/content/compression-multimodal-study/llava-work/scripts"
+LOG_FILE="$DRIVE/logs/run_$TIMESTAMP.log"
+MODEL_PATH="llava-hf/llava-1.5-7b-hf"   # ← change this for compression runs
 
-LOG_FILE="$LOG_DIR/baseline_run_$TIMESTAMP.log"
+mkdir -p "$DRIVE/logs"
 
-echo "=========================================="
-echo "BASELINE EVALUATION RUN"
-echo "Started: $(date)"
-echo "Log file: $LOG_FILE"
-echo "=========================================="
-
-# Redirect all output to log file AND console
 exec > >(tee -a "$LOG_FILE") 2>&1
 
-# Activate environment
-source ../../compression_env/bin/activate
+echo "========================================"
+echo "  BASELINE EVALUATION"
+echo "  Model:   $MODEL_PATH"
+echo "  Started: $(date)"
+echo "  Log:     $LOG_FILE"
+echo "========================================"
 
-# Run preflight check
-echo -e "\n[PREFLIGHT CHECK]"
-python preflight_check.py
+# Step 1: Preflight
+echo -e "\n[1/3] Preflight check..."
+python "$SCRIPTS/preflight_check.py"
 
-if [ $? -ne 0 ]; then
-    echo "❌ Preflight check failed. Aborting."
-    exit 1
-fi
+# Step 2: VQA
+echo -e "\n[2/3] VQA Evaluation (~2 hours)..."
+python "$SCRIPTS/evaluate_vqa.py" \
+    --model  "$MODEL_PATH" \
+    --data   "$DRIVE/data/vqa_val_5k" \
+    --output "$DRIVE/results/baseline_vqa.json"
 
-# Run VQA evaluation
-echo -e "\n=========================================="
-echo "[1/2] VQA EVALUATION"
-echo "=========================================="
-echo "Started: $(date)"
+echo "  ✅ VQA done: $(date)"
 
-python evaluate_vqa.py \
-    --model "llava-hf/llava-1.5-7b-hf" \
-    --data "../../shared/data/vqa_val_5k" \
-    --output "../results/baseline_vqa.json"
+# Step 3: Captioning
+echo -e "\n[3/3] Captioning Evaluation (~2.5 hours)..."
+python "$SCRIPTS/evaluate_captioning.py" \
+    --model  "$MODEL_PATH" \
+    --data   "$DRIVE/data/coco_val_5k" \
+    --output "$DRIVE/results/baseline_captioning.json"
 
-VQA_EXIT_CODE=$?
+echo "  ✅ Captioning done: $(date)"
 
-if [ $VQA_EXIT_CODE -eq 0 ]; then
-    echo "✅ VQA evaluation completed successfully"
-    echo "Finished: $(date)"
-else
-    echo "❌ VQA evaluation failed with exit code $VQA_EXIT_CODE"
-    exit 1
-fi
-
-# Run Captioning evaluation
-echo -e "\n=========================================="
-echo "[2/2] CAPTIONING EVALUATION"
-echo "=========================================="
-echo "Started: $(date)"
-
-python evaluate_captioning.py \
-    --model "llava-hf/llava-1.5-7b-hf" \
-    --data "../../shared/data/coco_val_5k" \
-    --output "../results/baseline_captioning.json"
-
-CAP_EXIT_CODE=$?
-
-if [ $CAP_EXIT_CODE -eq 0 ]; then
-    echo "✅ Captioning evaluation completed successfully"
-    echo "Finished: $(date)"
-else
-    echo "❌ Captioning evaluation failed with exit code $CAP_EXIT_CODE"
-    exit 1
-fi
-
-# Final summary
-echo -e "\n=========================================="
-echo "BASELINE EVALUATION COMPLETE"
-echo "=========================================="
-echo "Finished: $(date)"
-echo "Log saved to: $LOG_FILE"
-echo ""
-echo "Results:"
-echo "  VQA:        ../results/baseline_vqa.json"
-echo "  Captioning: ../results/baseline_captioning.json"
-echo "=========================================="
+echo -e "\n========================================"
+echo "  ✅ ALL DONE"
+echo "  Finished: $(date)"
+echo "  Results: $DRIVE/results/"
+echo "========================================"

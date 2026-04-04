@@ -71,7 +71,7 @@ from datasets import load_from_disk
 from tqdm import tqdm
 import json, argparse, os, re
 from datetime import datetime
-
+import re
 
 def save_json(data: dict, path: str):
     os.makedirs(os.path.dirname(path), exist_ok=True)
@@ -79,30 +79,58 @@ def save_json(data: dict, path: str):
         json.dump(data, f, indent=2)
 
 
-def normalize(text: str) -> str:
-    """Lowercase, strip punctuation, collapse whitespace."""
+ARTICLES = {"a", "an", "the"}
+CONTRACTIONS = {"don't": "do not", "isn't": "is not", "it's": "it is"}
+
+def normalize_answer(text: str) -> str:
+    """VQA-standard normalization: articles, punctuation, contractions."""
     text = text.lower().strip()
-    text = re.sub(r"[^\w\s]", "", text)
-    text = re.sub(r"\s+", " ", text)
-    return text.strip()
+    for c, e in CONTRACTIONS.items():
+        text = text.replace(c, e)
+    text = re.sub(r"([,\.!?;:])", r" \1 ", text)   # separate punctuation
+    text = re.sub(r"[^\w\s]", " ", text)            # remove remaining punct
+    text = " ".join(w for w in text.split() if w not in ARTICLES)
+    text = re.sub(r"\s+", " ", text).strip()
+    return text
 
-
-def is_exact(pred: str, gt: str) -> bool:
-    return normalize(pred) == normalize(gt)
-
-
-def is_fuzzy(pred: str, gt: str) -> bool:
-    pred_n, gt_n = normalize(pred), normalize(gt)
-    if pred_n == gt_n:
+def vqa_soft_match(pred: str, gt: str) -> bool:
+    """
+    VQA evaluation soft match:
+    1. Exact after normalization
+    2. Number equivalence (2 == two, 1 == yes for binary questions)
+    3. GT contained in pred (handles "2 people" when GT is "2")
+    4. Pred contained in GT (handles truncated answers)
+    """
+    p, g = normalize_answer(pred), normalize_answer(gt)
+    if p == g:
         return True
-    gt_words = set(gt_n.split())
-    pred_words = set(pred_n.split())
-    if gt_words and gt_words.issubset(pred_words):
+
+    # Number word equivalence
+    num_map = {"zero":"0","one":"1","two":"2","three":"3","four":"4",
+               "five":"5","six":"6","seven":"7","eight":"8","nine":"9","ten":"10"}
+    p_norm = num_map.get(p, p)
+    g_norm = num_map.get(g, g)
+    if p_norm == g_norm:
         return True
-    if pred_n.startswith(gt_n):
+
+    # GT fully contained in prediction
+    if g and g in p:
         return True
+
+    # Prediction fully contained in GT (pred is a substring answer)
+    if p and p in g:
+        return True
+
+    # Yes/No binary normalization
+    binary = {"yes": {"yes","yeah","yep","correct","true","right"},
+              "no":  {"no","nope","not","negative","false","wrong","none"}}
+    for canonical, variants in binary.items():
+        if g_norm == canonical and any(v in p for v in variants):
+            return True
+        if p_norm == canonical and any(v in g for v in variants):
+            return True
+
     return False
-
 
 def evaluate_vqa(
     model_path:       str  = "llava-hf/llava-1.5-7b-hf",
@@ -180,8 +208,8 @@ def evaluate_vqa(
                 skip_special_tokens=True
             ).strip()
 
-            exact = is_exact(answer_pred, answer_gt)
-            fuzzy = is_fuzzy(answer_pred, answer_gt)
+            exact = normalize_answer(answer_pred) == normalize_answer(answer_gt)
+            fuzzy = vqa_soft_match(answer_pred, answer_gt)
             if exact: exact_correct += 1
             if fuzzy: fuzzy_correct += 1
             total += 1

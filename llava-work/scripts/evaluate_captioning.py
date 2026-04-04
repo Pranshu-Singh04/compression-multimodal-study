@@ -164,7 +164,7 @@ def evaluate_captioning(
             if isinstance(captions_gt, str):
                 captions_gt = [captions_gt]
  
-            prompt = "USER: <image>\nDescribe this image in detail.\nASSISTANT:"
+            prompt = "USER: <image>\nWrite a short one-sentence caption.\nASSISTANT:"
             inputs = processor(
                 text=prompt,          # ← keyword: text
                 images=image,         # ← keyword: images
@@ -253,4 +253,3 @@ if __name__ == "__main__":
     print("\nFinal captioning scores:")
     for k, v in scores.items():
         print(f"  {k}: {v:.4f}")
- 

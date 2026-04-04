@@ -1,16 +1,18 @@
 # LLaVA-1.5-7B Compression Strategy
 
-**Date**: Week 2
-**Baseline VQA**:    XX.XX%   ← fill in from Day 5 results
-**Baseline BLEU-4**: X.XXX    ← fill in
-**Baseline CIDEr**:  X.XXX    ← fill in
+**Date**: Week 3
+**Baseline VQA Exact**:  65.76%
+**Baseline VQA Fuzzy**:  69.40%
+**Baseline BLEU-4**:     0.2625
+**Baseline CIDEr**:      0.8189
+**Samples**: 5000 | **Errors**: 0
 
-## Component Breakdown (from analyze_components.py)
-| Component        | Params | %    | Compression Plan          |
-|-----------------|--------|------|---------------------------|
-| Vision Tower    | 303M   | 4.4% | Light pruning 10-30% only |
-| MLP Connector   | 17M    | 0.2% | DO NOT COMPRESS           |
-| Language Model  | 7.03B  | 95.4%| INT8 first, then INT4     |
+## Compression Acceptance Thresholds (Weeks 4–7)
+| Metric     | Baseline | Floor     | Drop Rule |
+|------------|----------|-----------|-----------|
+| VQA Fuzzy  | 69.40%   | 64.40%    | −5pp abs  |
+| CIDEr      | 0.8189   | 0.7370    | −10%      |
+| BLEU-4     | 0.2625   | 0.2362    | −10%      |
 
 ## Week 4–7 Experiment Matrix
 ### Pruning (Week 4)
