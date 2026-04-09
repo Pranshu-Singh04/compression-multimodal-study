@@ -145,3 +145,23 @@ if all_ok:
 else:
     print("  ❌ ISSUES FOUND — check above before proceeding.\n")
     sys.exit(1)
+
+
+
+import json
+
+with open("results/baselines/embedding_metrics_baseline.json") as f:
+    emb = json.load(f)
+
+gap = emb["alignment_gap"]
+status = "PASS" if 0.15 <= gap <= 0.45 else "FAIL"
+print(f"[{status}] Embedding alignment gap: {gap:.4f} (expected 0.15–0.45)")
+
+with open("results/baselines/layer_sensitivity.json") as f:
+    layers = json.load(f)
+
+high_sens = [l for l in layers if l["sensitivity_tier"] == "HIGH"]
+low_sens  = [l for l in layers if l["sensitivity_tier"] == "LOW"]
+status = "PASS" if len(low_sens) >= 3 else "FAIL"
+print(f"[{status}] Pruning candidates found: {len(low_sens)} LOW-sensitivity layers")
+print(f"         Protected layers (HIGH):   {len(high_sens)}")
