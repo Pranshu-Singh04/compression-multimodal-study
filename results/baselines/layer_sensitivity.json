@@ -1,0 +1,5234 @@
+[
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.11.attention.self.key",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.06494,
+    "std": 0.08194,
+    "sparsity_potential": 0.10015,
+    "sensitivity_tier": "MED"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.11.attention.self.query",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.06119,
+    "std": 0.07738,
+    "sparsity_potential": 0.10611,
+    "sensitivity_tier": "MED"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.10.attention.self.key",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.05993,
+    "std": 0.07551,
+    "sparsity_potential": 0.10719,
+    "sensitivity_tier": "MED"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.10.attention.self.query",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.0573,
+    "std": 0.07241,
+    "sparsity_potential": 0.113,
+    "sensitivity_tier": "MED"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.9.attention.self.key",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.055,
+    "std": 0.06946,
+    "sparsity_potential": 0.11741,
+    "sensitivity_tier": "MED"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.7.attention.self.query",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.05467,
+    "std": 0.06904,
+    "sparsity_potential": 0.11827,
+    "sensitivity_tier": "MED"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.8.attention.self.key",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.0542,
+    "std": 0.06839,
+    "sparsity_potential": 0.11885,
+    "sensitivity_tier": "MED"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.8.attention.self.query",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.05411,
+    "std": 0.06829,
+    "sparsity_potential": 0.11888,
+    "sensitivity_tier": "MED"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.9.attention.self.query",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.05427,
+    "std": 0.0685,
+    "sparsity_potential": 0.11921,
+    "sensitivity_tier": "MED"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.7.attention.self.key",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.05406,
+    "std": 0.06834,
+    "sparsity_potential": 0.12062,
+    "sensitivity_tier": "MED"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.3.attention.self.key",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.05304,
+    "std": 0.06715,
+    "sparsity_potential": 0.12265,
+    "sensitivity_tier": "MED"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.4.attention.self.query",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.05204,
+    "std": 0.06599,
+    "sparsity_potential": 0.12521,
+    "sensitivity_tier": "MED"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.6.attention.self.query",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.05152,
+    "std": 0.06506,
+    "sparsity_potential": 0.1254,
+    "sensitivity_tier": "MED"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.3.attention.self.query",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.05175,
+    "std": 0.06567,
+    "sparsity_potential": 0.12555,
+    "sensitivity_tier": "MED"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.4.attention.self.key",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.05193,
+    "std": 0.0658,
+    "sparsity_potential": 0.12555,
+    "sensitivity_tier": "MED"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.6.attention.self.key",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.05125,
+    "std": 0.06473,
+    "sparsity_potential": 0.12567,
+    "sensitivity_tier": "MED"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.5.attention.self.query",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.05146,
+    "std": 0.06511,
+    "sparsity_potential": 0.12583,
+    "sensitivity_tier": "MED"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.5.attention.self.key",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.05147,
+    "std": 0.06516,
+    "sparsity_potential": 0.12625,
+    "sensitivity_tier": "MED"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.1.attention.self.key",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.05177,
+    "std": 0.06564,
+    "sparsity_potential": 0.12629,
+    "sensitivity_tier": "MED"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.1.attention.self.query",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.04984,
+    "std": 0.06338,
+    "sparsity_potential": 0.13134,
+    "sensitivity_tier": "MED"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.2.attention.self.key",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.05007,
+    "std": 0.06369,
+    "sparsity_potential": 0.13167,
+    "sensitivity_tier": "MED"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.11.crossattention.self.key",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.04803,
+    "std": 0.06066,
+    "sparsity_potential": 0.13485,
+    "sensitivity_tier": "MED"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.2.attention.self.query",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.04835,
+    "std": 0.06164,
+    "sparsity_potential": 0.13677,
+    "sensitivity_tier": "MED"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.11.crossattention.self.key",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.04666,
+    "std": 0.05894,
+    "sparsity_potential": 0.13827,
+    "sensitivity_tier": "MED"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.9.crossattention.self.key",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.04663,
+    "std": 0.05916,
+    "sparsity_potential": 0.1398,
+    "sensitivity_tier": "MED"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.0.attention.self.key",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.04743,
+    "std": 0.06094,
+    "sparsity_potential": 0.14024,
+    "sensitivity_tier": "MED"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.11.crossattention.self.query",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.04462,
+    "std": 0.05602,
+    "sparsity_potential": 0.14252,
+    "sensitivity_tier": "MED"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.10.crossattention.self.key",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.04565,
+    "std": 0.05803,
+    "sparsity_potential": 0.14388,
+    "sensitivity_tier": "MED"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.0.crossattention.self.key",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.045,
+    "std": 0.05703,
+    "sparsity_potential": 0.14471,
+    "sensitivity_tier": "MED"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.9.crossattention.self.key",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.04516,
+    "std": 0.05737,
+    "sparsity_potential": 0.14487,
+    "sensitivity_tier": "MED"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.1.crossattention.self.key",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.04525,
+    "std": 0.05754,
+    "sparsity_potential": 0.1453,
+    "sensitivity_tier": "MED"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.3.crossattention.self.key",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.04503,
+    "std": 0.05725,
+    "sparsity_potential": 0.14565,
+    "sensitivity_tier": "MED"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.6.crossattention.self.key",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.04537,
+    "std": 0.05781,
+    "sparsity_potential": 0.1457,
+    "sensitivity_tier": "MED"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.8.crossattention.self.key",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.04526,
+    "std": 0.05763,
+    "sparsity_potential": 0.14579,
+    "sensitivity_tier": "MED"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.11.crossattention.self.query",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.0436,
+    "std": 0.05478,
+    "sparsity_potential": 0.14591,
+    "sensitivity_tier": "MED"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.10.crossattention.self.query",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.04397,
+    "std": 0.0555,
+    "sparsity_potential": 0.14626,
+    "sensitivity_tier": "MED"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.0.crossattention.self.key",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.04453,
+    "std": 0.05648,
+    "sparsity_potential": 0.14683,
+    "sensitivity_tier": "MED"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.9.crossattention.self.query",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.04411,
+    "std": 0.05578,
+    "sparsity_potential": 0.1476,
+    "sensitivity_tier": "MED"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.3.crossattention.self.key",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.04434,
+    "std": 0.05645,
+    "sparsity_potential": 0.14808,
+    "sensitivity_tier": "MED"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.10.crossattention.self.key",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.04432,
+    "std": 0.05638,
+    "sparsity_potential": 0.14827,
+    "sensitivity_tier": "MED"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.6.crossattention.self.key",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.04458,
+    "std": 0.05684,
+    "sparsity_potential": 0.14831,
+    "sensitivity_tier": "MED"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.1.crossattention.self.key",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.04454,
+    "std": 0.0567,
+    "sparsity_potential": 0.14852,
+    "sensitivity_tier": "MED"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.5.crossattention.self.key",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.04456,
+    "std": 0.05687,
+    "sparsity_potential": 0.14883,
+    "sensitivity_tier": "MED"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.8.crossattention.self.key",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.04423,
+    "std": 0.05633,
+    "sparsity_potential": 0.14886,
+    "sensitivity_tier": "MED"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.2.crossattention.self.key",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.04398,
+    "std": 0.0562,
+    "sparsity_potential": 0.15071,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.3.attention.self.key",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.0427,
+    "std": 0.05401,
+    "sparsity_potential": 0.15139,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.10.crossattention.self.query",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.04278,
+    "std": 0.05413,
+    "sparsity_potential": 0.15147,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.9.crossattention.self.query",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.04286,
+    "std": 0.05428,
+    "sparsity_potential": 0.15209,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.5.crossattention.self.key",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.04375,
+    "std": 0.0559,
+    "sparsity_potential": 0.15217,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.6.attention.self.query",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.04247,
+    "std": 0.05385,
+    "sparsity_potential": 0.15218,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.7.crossattention.self.key",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.04301,
+    "std": 0.05475,
+    "sparsity_potential": 0.1524,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.6.attention.self.key",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.04222,
+    "std": 0.05334,
+    "sparsity_potential": 0.15272,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.8.crossattention.self.query",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.04208,
+    "std": 0.05318,
+    "sparsity_potential": 0.15294,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.7.attention.self.query",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.04218,
+    "std": 0.05352,
+    "sparsity_potential": 0.15321,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.2.crossattention.self.key",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.04325,
+    "std": 0.05532,
+    "sparsity_potential": 0.15398,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.5.attention.self.query",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.04198,
+    "std": 0.05334,
+    "sparsity_potential": 0.15439,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.6.crossattention.self.query",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.04182,
+    "std": 0.05298,
+    "sparsity_potential": 0.15447,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.7.attention.self.key",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.04166,
+    "std": 0.05269,
+    "sparsity_potential": 0.15529,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.7.crossattention.self.key",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.04235,
+    "std": 0.05395,
+    "sparsity_potential": 0.1554,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.2.attention.self.key",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.04209,
+    "std": 0.05367,
+    "sparsity_potential": 0.15561,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.5.attention.self.key",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.04179,
+    "std": 0.05291,
+    "sparsity_potential": 0.15567,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.1.attention.self.key",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.04197,
+    "std": 0.05332,
+    "sparsity_potential": 0.15582,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.8.crossattention.self.query",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.04114,
+    "std": 0.05208,
+    "sparsity_potential": 0.15676,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.4.attention.self.key",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.0412,
+    "std": 0.05216,
+    "sparsity_potential": 0.15686,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.3.attention.self.query",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.04142,
+    "std": 0.05263,
+    "sparsity_potential": 0.1571,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.5.crossattention.self.query",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.04144,
+    "std": 0.05257,
+    "sparsity_potential": 0.15735,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.4.attention.self.query",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.04123,
+    "std": 0.05242,
+    "sparsity_potential": 0.15761,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.3.crossattention.self.query",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.04089,
+    "std": 0.0518,
+    "sparsity_potential": 0.15762,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.6.crossattention.self.query",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.04114,
+    "std": 0.0522,
+    "sparsity_potential": 0.15793,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.0.attention.self.query",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.04241,
+    "std": 0.05473,
+    "sparsity_potential": 0.15869,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.4.crossattention.self.key",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.04183,
+    "std": 0.05342,
+    "sparsity_potential": 0.15909,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.10.attention.self.key",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.04066,
+    "std": 0.05143,
+    "sparsity_potential": 0.15913,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.1.crossattention.self.query",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.04068,
+    "std": 0.05144,
+    "sparsity_potential": 0.15938,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.5.crossattention.self.query",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.04079,
+    "std": 0.05182,
+    "sparsity_potential": 0.15976,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.3.crossattention.self.query",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.04033,
+    "std": 0.05114,
+    "sparsity_potential": 0.16026,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.0.attention.self.key",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.04092,
+    "std": 0.05241,
+    "sparsity_potential": 0.16066,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.7.crossattention.self.query",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.03997,
+    "std": 0.05055,
+    "sparsity_potential": 0.1608,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.cls.predictions.decoder",
+    "shape": [
+      30524,
+      768
+    ],
+    "mean_abs": 0.02536,
+    "std": 0.02648,
+    "sparsity_potential": 0.16155,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.1.crossattention.self.query",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.04011,
+    "std": 0.05077,
+    "sparsity_potential": 0.16156,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.4.crossattention.self.key",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.04103,
+    "std": 0.05245,
+    "sparsity_potential": 0.16206,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.8.attention.self.query",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.03997,
+    "std": 0.05089,
+    "sparsity_potential": 0.16227,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.2.crossattention.self.query",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.03998,
+    "std": 0.05074,
+    "sparsity_potential": 0.16272,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.11.attention.self.key",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.04026,
+    "std": 0.05125,
+    "sparsity_potential": 0.16285,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.2.attention.self.query",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.04044,
+    "std": 0.05167,
+    "sparsity_potential": 0.16329,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.7.crossattention.self.query",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.03937,
+    "std": 0.04984,
+    "sparsity_potential": 0.16368,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.1.attention.self.query",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.0398,
+    "std": 0.05071,
+    "sparsity_potential": 0.16438,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.9.attention.self.query",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.0392,
+    "std": 0.04971,
+    "sparsity_potential": 0.1652,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.8.attention.self.key",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.03924,
+    "std": 0.04969,
+    "sparsity_potential": 0.16539,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.0.crossattention.self.query",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.03868,
+    "std": 0.04892,
+    "sparsity_potential": 0.16643,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.2.crossattention.self.query",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.03931,
+    "std": 0.04998,
+    "sparsity_potential": 0.16663,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.9.attention.self.key",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.03844,
+    "std": 0.04869,
+    "sparsity_potential": 0.16825,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.0.crossattention.self.query",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.03829,
+    "std": 0.04846,
+    "sparsity_potential": 0.16831,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.4.crossattention.self.query",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.03849,
+    "std": 0.04887,
+    "sparsity_potential": 0.1691,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.11.attention.self.query",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.03815,
+    "std": 0.04839,
+    "sparsity_potential": 0.16965,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.2.intermediate.dense",
+    "shape": [
+      3072,
+      768
+    ],
+    "mean_abs": 0.03727,
+    "std": 0.04698,
+    "sparsity_potential": 0.17097,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.8.intermediate.dense",
+    "shape": [
+      3072,
+      768
+    ],
+    "mean_abs": 0.03724,
+    "std": 0.04687,
+    "sparsity_potential": 0.17129,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.9.intermediate.dense",
+    "shape": [
+      3072,
+      768
+    ],
+    "mean_abs": 0.0373,
+    "std": 0.04714,
+    "sparsity_potential": 0.17144,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.2.intermediate.dense",
+    "shape": [
+      3072,
+      768
+    ],
+    "mean_abs": 0.03722,
+    "std": 0.04692,
+    "sparsity_potential": 0.1715,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.8.intermediate.dense",
+    "shape": [
+      3072,
+      768
+    ],
+    "mean_abs": 0.03722,
+    "std": 0.04685,
+    "sparsity_potential": 0.17155,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.9.intermediate.dense",
+    "shape": [
+      3072,
+      768
+    ],
+    "mean_abs": 0.03729,
+    "std": 0.04712,
+    "sparsity_potential": 0.17178,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.6.intermediate.dense",
+    "shape": [
+      3072,
+      768
+    ],
+    "mean_abs": 0.03719,
+    "std": 0.04685,
+    "sparsity_potential": 0.17183,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.10.attention.self.query",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.03773,
+    "std": 0.04813,
+    "sparsity_potential": 0.172,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.7.intermediate.dense",
+    "shape": [
+      3072,
+      768
+    ],
+    "mean_abs": 0.03702,
+    "std": 0.0466,
+    "sparsity_potential": 0.1721,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.6.intermediate.dense",
+    "shape": [
+      3072,
+      768
+    ],
+    "mean_abs": 0.03715,
+    "std": 0.04679,
+    "sparsity_potential": 0.17219,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.4.intermediate.dense",
+    "shape": [
+      3072,
+      768
+    ],
+    "mean_abs": 0.03716,
+    "std": 0.04682,
+    "sparsity_potential": 0.17223,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.4.crossattention.self.query",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.03785,
+    "std": 0.04809,
+    "sparsity_potential": 0.17224,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.4.intermediate.dense",
+    "shape": [
+      3072,
+      768
+    ],
+    "mean_abs": 0.0371,
+    "std": 0.04676,
+    "sparsity_potential": 0.17242,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.0.intermediate.dense",
+    "shape": [
+      3072,
+      768
+    ],
+    "mean_abs": 0.03682,
+    "std": 0.04636,
+    "sparsity_potential": 0.17244,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.3.intermediate.dense",
+    "shape": [
+      3072,
+      768
+    ],
+    "mean_abs": 0.03702,
+    "std": 0.04662,
+    "sparsity_potential": 0.17271,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.3.intermediate.dense",
+    "shape": [
+      3072,
+      768
+    ],
+    "mean_abs": 0.03707,
+    "std": 0.04669,
+    "sparsity_potential": 0.17284,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.5.intermediate.dense",
+    "shape": [
+      3072,
+      768
+    ],
+    "mean_abs": 0.03707,
+    "std": 0.04672,
+    "sparsity_potential": 0.17289,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.5.intermediate.dense",
+    "shape": [
+      3072,
+      768
+    ],
+    "mean_abs": 0.03702,
+    "std": 0.04665,
+    "sparsity_potential": 0.17297,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.7.intermediate.dense",
+    "shape": [
+      3072,
+      768
+    ],
+    "mean_abs": 0.03692,
+    "std": 0.04649,
+    "sparsity_potential": 0.17298,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.0.intermediate.dense",
+    "shape": [
+      3072,
+      768
+    ],
+    "mean_abs": 0.03664,
+    "std": 0.04614,
+    "sparsity_potential": 0.17354,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.10.intermediate.dense",
+    "shape": [
+      3072,
+      768
+    ],
+    "mean_abs": 0.03662,
+    "std": 0.04622,
+    "sparsity_potential": 0.17367,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.10.intermediate.dense",
+    "shape": [
+      3072,
+      768
+    ],
+    "mean_abs": 0.03659,
+    "std": 0.04617,
+    "sparsity_potential": 0.17379,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.1.intermediate.dense",
+    "shape": [
+      3072,
+      768
+    ],
+    "mean_abs": 0.03642,
+    "std": 0.0459,
+    "sparsity_potential": 0.17546,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.1.intermediate.dense",
+    "shape": [
+      3072,
+      768
+    ],
+    "mean_abs": 0.03636,
+    "std": 0.04582,
+    "sparsity_potential": 0.1755,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.0.attention.self.query",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.03722,
+    "std": 0.04822,
+    "sparsity_potential": 0.17882,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.11.intermediate.dense",
+    "shape": [
+      3072,
+      768
+    ],
+    "mean_abs": 0.03378,
+    "std": 0.04236,
+    "sparsity_potential": 0.18692,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.11.intermediate.dense",
+    "shape": [
+      3072,
+      768
+    ],
+    "mean_abs": 0.03379,
+    "std": 0.04237,
+    "sparsity_potential": 0.1871,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "vision_model.encoder.layers.10.mlp.fc2",
+    "shape": [
+      768,
+      3072
+    ],
+    "mean_abs": 0.03635,
+    "std": 0.04731,
+    "sparsity_potential": 0.18764,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "vision_model.encoder.layers.11.self_attn.qkv",
+    "shape": [
+      2304,
+      768
+    ],
+    "mean_abs": 0.03163,
+    "std": 0.04007,
+    "sparsity_potential": 0.20295,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "vision_model.encoder.layers.10.mlp.fc1",
+    "shape": [
+      3072,
+      768
+    ],
+    "mean_abs": 0.03217,
+    "std": 0.04132,
+    "sparsity_potential": 0.20502,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "vision_model.encoder.layers.10.self_attn.qkv",
+    "shape": [
+      2304,
+      768
+    ],
+    "mean_abs": 0.03161,
+    "std": 0.04037,
+    "sparsity_potential": 0.20721,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "vision_model.encoder.layers.9.self_attn.qkv",
+    "shape": [
+      2304,
+      768
+    ],
+    "mean_abs": 0.03155,
+    "std": 0.0405,
+    "sparsity_potential": 0.2101,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "vision_model.encoder.layers.11.mlp.fc1",
+    "shape": [
+      3072,
+      768
+    ],
+    "mean_abs": 0.03018,
+    "std": 0.03823,
+    "sparsity_potential": 0.21373,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "vision_model.encoder.layers.9.mlp.fc2",
+    "shape": [
+      768,
+      3072
+    ],
+    "mean_abs": 0.03121,
+    "std": 0.04051,
+    "sparsity_potential": 0.21551,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "vision_model.encoder.layers.8.self_attn.qkv",
+    "shape": [
+      2304,
+      768
+    ],
+    "mean_abs": 0.03108,
+    "std": 0.04014,
+    "sparsity_potential": 0.21592,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "vision_model.encoder.layers.7.self_attn.qkv",
+    "shape": [
+      2304,
+      768
+    ],
+    "mean_abs": 0.0309,
+    "std": 0.04011,
+    "sparsity_potential": 0.21974,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "vision_model.encoder.layers.9.mlp.fc1",
+    "shape": [
+      3072,
+      768
+    ],
+    "mean_abs": 0.02886,
+    "std": 0.03671,
+    "sparsity_potential": 0.22466,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "vision_model.encoder.layers.6.self_attn.qkv",
+    "shape": [
+      2304,
+      768
+    ],
+    "mean_abs": 0.03068,
+    "std": 0.0401,
+    "sparsity_potential": 0.225,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "vision_model.encoder.layers.11.self_attn.projection",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02794,
+    "std": 0.03513,
+    "sparsity_potential": 0.22614,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "vision_model.encoder.layers.5.self_attn.qkv",
+    "shape": [
+      2304,
+      768
+    ],
+    "mean_abs": 0.03028,
+    "std": 0.03972,
+    "sparsity_potential": 0.22922,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "vision_model.encoder.layers.8.mlp.fc1",
+    "shape": [
+      3072,
+      768
+    ],
+    "mean_abs": 0.02734,
+    "std": 0.03452,
+    "sparsity_potential": 0.2332,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "vision_model.encoder.layers.7.mlp.fc1",
+    "shape": [
+      3072,
+      768
+    ],
+    "mean_abs": 0.02724,
+    "std": 0.0347,
+    "sparsity_potential": 0.23677,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "vision_model.encoder.layers.6.mlp.fc1",
+    "shape": [
+      3072,
+      768
+    ],
+    "mean_abs": 0.02729,
+    "std": 0.03485,
+    "sparsity_potential": 0.23912,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "vision_model.encoder.layers.4.self_attn.qkv",
+    "shape": [
+      2304,
+      768
+    ],
+    "mean_abs": 0.03024,
+    "std": 0.04053,
+    "sparsity_potential": 0.23932,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "vision_model.encoder.layers.3.self_attn.qkv",
+    "shape": [
+      2304,
+      768
+    ],
+    "mean_abs": 0.0312,
+    "std": 0.04264,
+    "sparsity_potential": 0.24072,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "vision_model.encoder.layers.5.mlp.fc1",
+    "shape": [
+      3072,
+      768
+    ],
+    "mean_abs": 0.02718,
+    "std": 0.03473,
+    "sparsity_potential": 0.24099,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.5.attention.self.value",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.0266,
+    "std": 0.03372,
+    "sparsity_potential": 0.24155,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "vision_model.encoder.layers.11.mlp.fc2",
+    "shape": [
+      768,
+      3072
+    ],
+    "mean_abs": 0.02673,
+    "std": 0.03468,
+    "sparsity_potential": 0.2426,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.8.attention.self.value",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.0262,
+    "std": 0.03314,
+    "sparsity_potential": 0.24468,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.8.attention.output.dense",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02598,
+    "std": 0.03294,
+    "sparsity_potential": 0.24631,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "vision_model.encoder.layers.4.mlp.fc1",
+    "shape": [
+      3072,
+      768
+    ],
+    "mean_abs": 0.02688,
+    "std": 0.03444,
+    "sparsity_potential": 0.24691,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.7.attention.self.value",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02603,
+    "std": 0.03305,
+    "sparsity_potential": 0.24692,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.9.attention.output.dense",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02538,
+    "std": 0.03196,
+    "sparsity_potential": 0.24897,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.4.attention.self.value",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02561,
+    "std": 0.03239,
+    "sparsity_potential": 0.24923,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.5.attention.output.dense",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02594,
+    "std": 0.0331,
+    "sparsity_potential": 0.2497,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.9.attention.self.value",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02555,
+    "std": 0.03228,
+    "sparsity_potential": 0.25002,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.2.attention.self.value",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02557,
+    "std": 0.03232,
+    "sparsity_potential": 0.25036,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.7.attention.output.dense",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02573,
+    "std": 0.03279,
+    "sparsity_potential": 0.2512,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.6.attention.self.value",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.0254,
+    "std": 0.03213,
+    "sparsity_potential": 0.25128,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "vision_model.encoder.layers.10.self_attn.projection",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02483,
+    "std": 0.03118,
+    "sparsity_potential": 0.25322,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.1.attention.self.value",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02577,
+    "std": 0.03272,
+    "sparsity_potential": 0.25326,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "vision_model.encoder.layers.3.mlp.fc1",
+    "shape": [
+      3072,
+      768
+    ],
+    "mean_abs": 0.02662,
+    "std": 0.03447,
+    "sparsity_potential": 0.25624,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "vision_model.encoder.layers.2.mlp.fc1",
+    "shape": [
+      3072,
+      768
+    ],
+    "mean_abs": 0.02642,
+    "std": 0.03426,
+    "sparsity_potential": 0.25668,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.3.attention.self.value",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02505,
+    "std": 0.03181,
+    "sparsity_potential": 0.2584,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.1.attention.output.dense",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02505,
+    "std": 0.03198,
+    "sparsity_potential": 0.25846,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.2.attention.output.dense",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02464,
+    "std": 0.03121,
+    "sparsity_potential": 0.25861,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "vision_model.encoder.layers.1.mlp.fc1",
+    "shape": [
+      3072,
+      768
+    ],
+    "mean_abs": 0.02691,
+    "std": 0.0356,
+    "sparsity_potential": 0.26013,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.6.attention.output.dense",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02483,
+    "std": 0.03168,
+    "sparsity_potential": 0.2609,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "vision_model.encoder.layers.2.self_attn.qkv",
+    "shape": [
+      2304,
+      768
+    ],
+    "mean_abs": 0.0299,
+    "std": 0.04147,
+    "sparsity_potential": 0.26265,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.4.attention.output.dense",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02464,
+    "std": 0.03151,
+    "sparsity_potential": 0.26327,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.10.attention.output.dense",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02404,
+    "std": 0.03066,
+    "sparsity_potential": 0.26543,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.10.attention.self.value",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02415,
+    "std": 0.0306,
+    "sparsity_potential": 0.26619,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "vision_model.encoder.layers.9.self_attn.projection",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02336,
+    "std": 0.02938,
+    "sparsity_potential": 0.26755,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.cls.predictions.transform.dense",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02491,
+    "std": 0.03472,
+    "sparsity_potential": 0.269,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.3.attention.output.dense",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02399,
+    "std": 0.03066,
+    "sparsity_potential": 0.2705,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.5.attention.self.value",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02325,
+    "std": 0.02933,
+    "sparsity_potential": 0.27214,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.8.attention.self.value",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02313,
+    "std": 0.02908,
+    "sparsity_potential": 0.27224,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.8.attention.output.dense",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02306,
+    "std": 0.02903,
+    "sparsity_potential": 0.27259,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.7.attention.self.value",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02296,
+    "std": 0.02889,
+    "sparsity_potential": 0.2734,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.6.attention.self.value",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02299,
+    "std": 0.02894,
+    "sparsity_potential": 0.27404,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "vision_model.encoder.layers.8.mlp.fc2",
+    "shape": [
+      768,
+      3072
+    ],
+    "mean_abs": 0.02353,
+    "std": 0.03018,
+    "sparsity_potential": 0.27548,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.9.attention.output.dense",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02263,
+    "std": 0.02843,
+    "sparsity_potential": 0.27646,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.7.attention.output.dense",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02281,
+    "std": 0.02879,
+    "sparsity_potential": 0.27699,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.9.attention.self.value",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02271,
+    "std": 0.02858,
+    "sparsity_potential": 0.27756,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.5.attention.output.dense",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02273,
+    "std": 0.02874,
+    "sparsity_potential": 0.27989,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "vision_model.encoder.layers.8.self_attn.projection",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02234,
+    "std": 0.02808,
+    "sparsity_potential": 0.28029,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.6.attention.output.dense",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02262,
+    "std": 0.02863,
+    "sparsity_potential": 0.28124,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.4.attention.self.value",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02225,
+    "std": 0.02805,
+    "sparsity_potential": 0.28401,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.11.crossattention.self.value",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02177,
+    "std": 0.02739,
+    "sparsity_potential": 0.28879,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.11.crossattention.self.value",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02171,
+    "std": 0.02732,
+    "sparsity_potential": 0.28955,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.0.attention.output.dense",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02236,
+    "std": 0.02865,
+    "sparsity_potential": 0.29059,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.0.attention.self.value",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02282,
+    "std": 0.02926,
+    "sparsity_potential": 0.29063,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.11.crossattention.output.dense",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02148,
+    "std": 0.02701,
+    "sparsity_potential": 0.29136,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "vision_model.encoder.layers.1.mlp.fc2",
+    "shape": [
+      768,
+      3072
+    ],
+    "mean_abs": 0.02463,
+    "std": 0.03283,
+    "sparsity_potential": 0.29142,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.4.attention.output.dense",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02178,
+    "std": 0.02757,
+    "sparsity_potential": 0.29142,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.11.crossattention.output.dense",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02142,
+    "std": 0.02695,
+    "sparsity_potential": 0.29215,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.5.crossattention.self.value",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02148,
+    "std": 0.02702,
+    "sparsity_potential": 0.29247,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.10.attention.output.dense",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02124,
+    "std": 0.02664,
+    "sparsity_potential": 0.29261,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "vision_model.encoder.layers.7.self_attn.projection",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02149,
+    "std": 0.02707,
+    "sparsity_potential": 0.29275,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.1.attention.self.value",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02187,
+    "std": 0.02768,
+    "sparsity_potential": 0.29327,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.7.output.dense",
+    "shape": [
+      768,
+      3072
+    ],
+    "mean_abs": 0.02186,
+    "std": 0.02824,
+    "sparsity_potential": 0.29344,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.5.crossattention.self.value",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02136,
+    "std": 0.02688,
+    "sparsity_potential": 0.29378,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.4.output.dense",
+    "shape": [
+      768,
+      3072
+    ],
+    "mean_abs": 0.022,
+    "std": 0.02862,
+    "sparsity_potential": 0.29436,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.6.output.dense",
+    "shape": [
+      768,
+      3072
+    ],
+    "mean_abs": 0.02192,
+    "std": 0.02832,
+    "sparsity_potential": 0.29437,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.1.crossattention.self.value",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02139,
+    "std": 0.02693,
+    "sparsity_potential": 0.29438,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.8.crossattention.self.value",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02128,
+    "std": 0.02678,
+    "sparsity_potential": 0.29477,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.7.output.dense",
+    "shape": [
+      768,
+      3072
+    ],
+    "mean_abs": 0.02176,
+    "std": 0.02811,
+    "sparsity_potential": 0.29478,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.10.crossattention.self.value",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02125,
+    "std": 0.02673,
+    "sparsity_potential": 0.29481,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.10.crossattention.self.value",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02123,
+    "std": 0.02669,
+    "sparsity_potential": 0.29489,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.8.output.dense",
+    "shape": [
+      768,
+      3072
+    ],
+    "mean_abs": 0.02168,
+    "std": 0.028,
+    "sparsity_potential": 0.29493,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.1.output.dense",
+    "shape": [
+      768,
+      3072
+    ],
+    "mean_abs": 0.02173,
+    "std": 0.02812,
+    "sparsity_potential": 0.29513,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.2.output.dense",
+    "shape": [
+      768,
+      3072
+    ],
+    "mean_abs": 0.02181,
+    "std": 0.02824,
+    "sparsity_potential": 0.29516,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.1.crossattention.self.value",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02124,
+    "std": 0.02673,
+    "sparsity_potential": 0.29541,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.3.output.dense",
+    "shape": [
+      768,
+      3072
+    ],
+    "mean_abs": 0.02178,
+    "std": 0.02855,
+    "sparsity_potential": 0.29548,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.4.output.dense",
+    "shape": [
+      768,
+      3072
+    ],
+    "mean_abs": 0.02192,
+    "std": 0.02853,
+    "sparsity_potential": 0.29551,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.8.crossattention.self.value",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02121,
+    "std": 0.02668,
+    "sparsity_potential": 0.29584,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.7.crossattention.self.value",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02128,
+    "std": 0.02683,
+    "sparsity_potential": 0.29612,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.1.output.dense",
+    "shape": [
+      768,
+      3072
+    ],
+    "mean_abs": 0.02164,
+    "std": 0.02801,
+    "sparsity_potential": 0.29628,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.8.output.dense",
+    "shape": [
+      768,
+      3072
+    ],
+    "mean_abs": 0.02158,
+    "std": 0.0279,
+    "sparsity_potential": 0.29632,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.2.output.dense",
+    "shape": [
+      768,
+      3072
+    ],
+    "mean_abs": 0.02174,
+    "std": 0.02815,
+    "sparsity_potential": 0.29636,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.6.output.dense",
+    "shape": [
+      768,
+      3072
+    ],
+    "mean_abs": 0.0218,
+    "std": 0.02819,
+    "sparsity_potential": 0.29642,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.5.output.dense",
+    "shape": [
+      768,
+      3072
+    ],
+    "mean_abs": 0.02182,
+    "std": 0.02832,
+    "sparsity_potential": 0.29653,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.7.crossattention.self.value",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.0212,
+    "std": 0.02672,
+    "sparsity_potential": 0.29654,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.3.output.dense",
+    "shape": [
+      768,
+      3072
+    ],
+    "mean_abs": 0.02171,
+    "std": 0.02847,
+    "sparsity_potential": 0.29673,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.10.crossattention.output.dense",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02102,
+    "std": 0.02643,
+    "sparsity_potential": 0.29685,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.10.crossattention.output.dense",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02099,
+    "std": 0.02638,
+    "sparsity_potential": 0.29755,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.5.output.dense",
+    "shape": [
+      768,
+      3072
+    ],
+    "mean_abs": 0.02174,
+    "std": 0.02822,
+    "sparsity_potential": 0.29777,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.10.attention.self.value",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02117,
+    "std": 0.02666,
+    "sparsity_potential": 0.29795,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.7.crossattention.output.dense",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02101,
+    "std": 0.02648,
+    "sparsity_potential": 0.29862,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.5.crossattention.output.dense",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02107,
+    "std": 0.02654,
+    "sparsity_potential": 0.29875,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "vision_model.encoder.layers.6.self_attn.projection",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02122,
+    "std": 0.02685,
+    "sparsity_potential": 0.29901,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.8.crossattention.output.dense",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02095,
+    "std": 0.02638,
+    "sparsity_potential": 0.29913,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.7.crossattention.output.dense",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02092,
+    "std": 0.02637,
+    "sparsity_potential": 0.30004,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.1.crossattention.output.dense",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02088,
+    "std": 0.02644,
+    "sparsity_potential": 0.30011,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.9.output.dense",
+    "shape": [
+      768,
+      3072
+    ],
+    "mean_abs": 0.02128,
+    "std": 0.02809,
+    "sparsity_potential": 0.30014,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.9.crossattention.self.value",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02078,
+    "std": 0.02612,
+    "sparsity_potential": 0.30072,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.5.crossattention.output.dense",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02097,
+    "std": 0.02643,
+    "sparsity_potential": 0.30082,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.8.crossattention.output.dense",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02086,
+    "std": 0.02628,
+    "sparsity_potential": 0.30093,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.6.crossattention.self.value",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02095,
+    "std": 0.02644,
+    "sparsity_potential": 0.3016,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.9.crossattention.self.value",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.0207,
+    "std": 0.02601,
+    "sparsity_potential": 0.30166,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.1.crossattention.output.dense",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02075,
+    "std": 0.02627,
+    "sparsity_potential": 0.30202,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.1.attention.output.dense",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02116,
+    "std": 0.02704,
+    "sparsity_potential": 0.30204,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.9.output.dense",
+    "shape": [
+      768,
+      3072
+    ],
+    "mean_abs": 0.02114,
+    "std": 0.02796,
+    "sparsity_potential": 0.30209,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.3.crossattention.self.value",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02086,
+    "std": 0.02633,
+    "sparsity_potential": 0.30256,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.11.attention.self.value",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02077,
+    "std": 0.02616,
+    "sparsity_potential": 0.30259,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "vision_model.encoder.layers.1.self_attn.qkv",
+    "shape": [
+      2304,
+      768
+    ],
+    "mean_abs": 0.02814,
+    "std": 0.04023,
+    "sparsity_potential": 0.30263,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.2.crossattention.self.value",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.0208,
+    "std": 0.02619,
+    "sparsity_potential": 0.30264,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.0.crossattention.self.value",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02076,
+    "std": 0.02616,
+    "sparsity_potential": 0.30266,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.6.crossattention.self.value",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02084,
+    "std": 0.02631,
+    "sparsity_potential": 0.30274,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.0.crossattention.self.value",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02071,
+    "std": 0.02609,
+    "sparsity_potential": 0.3029,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.3.crossattention.self.value",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.0208,
+    "std": 0.02625,
+    "sparsity_potential": 0.30318,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.9.crossattention.output.dense",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02057,
+    "std": 0.02586,
+    "sparsity_potential": 0.30329,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.9.crossattention.output.dense",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02049,
+    "std": 0.02576,
+    "sparsity_potential": 0.30411,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.0.output.dense",
+    "shape": [
+      768,
+      3072
+    ],
+    "mean_abs": 0.02101,
+    "std": 0.02728,
+    "sparsity_potential": 0.30423,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "vision_model.encoder.layers.5.self_attn.projection",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02079,
+    "std": 0.02634,
+    "sparsity_potential": 0.30513,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.4.crossattention.self.value",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02068,
+    "std": 0.02611,
+    "sparsity_potential": 0.30519,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.2.crossattention.output.dense",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02033,
+    "std": 0.02556,
+    "sparsity_potential": 0.30527,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.6.crossattention.output.dense",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02058,
+    "std": 0.02597,
+    "sparsity_potential": 0.30542,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.2.crossattention.self.value",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02062,
+    "std": 0.02596,
+    "sparsity_potential": 0.30553,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.4.crossattention.self.value",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02061,
+    "std": 0.02601,
+    "sparsity_potential": 0.30629,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.6.crossattention.output.dense",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.0205,
+    "std": 0.02586,
+    "sparsity_potential": 0.30634,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.3.crossattention.output.dense",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02058,
+    "std": 0.02603,
+    "sparsity_potential": 0.30639,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.0.output.dense",
+    "shape": [
+      768,
+      3072
+    ],
+    "mean_abs": 0.02088,
+    "std": 0.02712,
+    "sparsity_potential": 0.30658,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.0.crossattention.output.dense",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02057,
+    "std": 0.02606,
+    "sparsity_potential": 0.30692,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.3.crossattention.output.dense",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02053,
+    "std": 0.02597,
+    "sparsity_potential": 0.30699,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.0.crossattention.output.dense",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02052,
+    "std": 0.02601,
+    "sparsity_potential": 0.30812,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.4.crossattention.output.dense",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02039,
+    "std": 0.02575,
+    "sparsity_potential": 0.30865,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.2.crossattention.output.dense",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02015,
+    "std": 0.02534,
+    "sparsity_potential": 0.30881,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.11.attention.output.dense",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02036,
+    "std": 0.02627,
+    "sparsity_potential": 0.3095,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.4.crossattention.output.dense",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02031,
+    "std": 0.02567,
+    "sparsity_potential": 0.3103,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.3.attention.self.value",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02035,
+    "std": 0.0257,
+    "sparsity_potential": 0.3106,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.0.attention.output.dense",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02023,
+    "std": 0.02581,
+    "sparsity_potential": 0.31431,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.0.attention.self.value",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02049,
+    "std": 0.02604,
+    "sparsity_potential": 0.3152,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "vision_model.encoder.layers.0.mlp.fc1",
+    "shape": [
+      3072,
+      768
+    ],
+    "mean_abs": 0.02405,
+    "std": 0.03236,
+    "sparsity_potential": 0.31522,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.10.output.dense",
+    "shape": [
+      768,
+      3072
+    ],
+    "mean_abs": 0.02005,
+    "std": 0.02602,
+    "sparsity_potential": 0.31562,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.3.attention.output.dense",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02007,
+    "std": 0.02548,
+    "sparsity_potential": 0.31629,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.2.attention.self.value",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02024,
+    "std": 0.02571,
+    "sparsity_potential": 0.31719,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.10.output.dense",
+    "shape": [
+      768,
+      3072
+    ],
+    "mean_abs": 0.01987,
+    "std": 0.02581,
+    "sparsity_potential": 0.31865,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "vision_model.encoder.layers.4.self_attn.projection",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.01996,
+    "std": 0.02541,
+    "sparsity_potential": 0.32125,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "vision_model.encoder.layers.3.self_attn.projection",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.02024,
+    "std": 0.02604,
+    "sparsity_potential": 0.32298,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_decoder.bert.encoder.layer.11.output.dense",
+    "shape": [
+      768,
+      3072
+    ],
+    "mean_abs": 0.01965,
+    "std": 0.02513,
+    "sparsity_potential": 0.32329,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.2.attention.output.dense",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.01986,
+    "std": 0.02538,
+    "sparsity_potential": 0.32349,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.11.attention.self.value",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.0191,
+    "std": 0.024,
+    "sparsity_potential": 0.32536,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.11.output.dense",
+    "shape": [
+      768,
+      3072
+    ],
+    "mean_abs": 0.01958,
+    "std": 0.02511,
+    "sparsity_potential": 0.32536,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "vision_model.encoder.layers.7.mlp.fc2",
+    "shape": [
+      768,
+      3072
+    ],
+    "mean_abs": 0.01967,
+    "std": 0.02524,
+    "sparsity_potential": 0.3255,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "text_encoder.encoder.layer.11.attention.output.dense",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.01843,
+    "std": 0.02317,
+    "sparsity_potential": 0.3356,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "vision_model.encoder.layers.2.mlp.fc2",
+    "shape": [
+      768,
+      3072
+    ],
+    "mean_abs": 0.02038,
+    "std": 0.02705,
+    "sparsity_potential": 0.34249,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "vision_model.encoder.layers.2.self_attn.projection",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.01951,
+    "std": 0.0255,
+    "sparsity_potential": 0.34324,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "vision_model.encoder.layers.6.mlp.fc2",
+    "shape": [
+      768,
+      3072
+    ],
+    "mean_abs": 0.01866,
+    "std": 0.02409,
+    "sparsity_potential": 0.34576,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "vision_model.encoder.layers.0.self_attn.qkv",
+    "shape": [
+      2304,
+      768
+    ],
+    "mean_abs": 0.02713,
+    "std": 0.04239,
+    "sparsity_potential": 0.35066,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "text_model.encoder.layers.0.self_attn.q_proj",
+    "shape": [
+      512,
+      512
+    ],
+    "mean_abs": 0.01796,
+    "std": 0.02292,
+    "sparsity_potential": 0.35706,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "vision_model.encoder.layers.5.mlp.fc2",
+    "shape": [
+      768,
+      3072
+    ],
+    "mean_abs": 0.01825,
+    "std": 0.0238,
+    "sparsity_potential": 0.35708,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "vision_model.encoder.layers.1.self_attn.projection",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.01954,
+    "std": 0.02628,
+    "sparsity_potential": 0.3598,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "vision_model.encoder.layers.0.mlp.fc2",
+    "shape": [
+      768,
+      3072
+    ],
+    "mean_abs": 0.02153,
+    "std": 0.0312,
+    "sparsity_potential": 0.36529,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "text_model.encoder.layers.0.self_attn.k_proj",
+    "shape": [
+      512,
+      512
+    ],
+    "mean_abs": 0.01737,
+    "std": 0.02222,
+    "sparsity_potential": 0.36867,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "vision_model.encoder.layers.3.mlp.fc2",
+    "shape": [
+      768,
+      3072
+    ],
+    "mean_abs": 0.01842,
+    "std": 0.02448,
+    "sparsity_potential": 0.37117,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "text_model.encoder.layers.3.self_attn.q_proj",
+    "shape": [
+      512,
+      512
+    ],
+    "mean_abs": 0.01676,
+    "std": 0.02117,
+    "sparsity_potential": 0.37199,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "vision_model.encoder.layers.4.mlp.fc2",
+    "shape": [
+      768,
+      3072
+    ],
+    "mean_abs": 0.01766,
+    "std": 0.02313,
+    "sparsity_potential": 0.37388,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "text_model.encoder.layers.1.self_attn.q_proj",
+    "shape": [
+      512,
+      512
+    ],
+    "mean_abs": 0.01724,
+    "std": 0.02211,
+    "sparsity_potential": 0.37399,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "text_model.encoder.layers.2.self_attn.q_proj",
+    "shape": [
+      512,
+      512
+    ],
+    "mean_abs": 0.01705,
+    "std": 0.02181,
+    "sparsity_potential": 0.37513,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "text_model.encoder.layers.1.self_attn.k_proj",
+    "shape": [
+      512,
+      512
+    ],
+    "mean_abs": 0.01733,
+    "std": 0.02235,
+    "sparsity_potential": 0.37892,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "text_model.encoder.layers.4.self_attn.q_proj",
+    "shape": [
+      512,
+      512
+    ],
+    "mean_abs": 0.01642,
+    "std": 0.02077,
+    "sparsity_potential": 0.38013,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "text_model.encoder.layers.2.self_attn.k_proj",
+    "shape": [
+      512,
+      512
+    ],
+    "mean_abs": 0.01667,
+    "std": 0.02131,
+    "sparsity_potential": 0.38394,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "text_model.encoder.layers.11.self_attn.v_proj",
+    "shape": [
+      512,
+      512
+    ],
+    "mean_abs": 0.01615,
+    "std": 0.02058,
+    "sparsity_potential": 0.38868,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "text_model.encoder.layers.3.self_attn.k_proj",
+    "shape": [
+      512,
+      512
+    ],
+    "mean_abs": 0.01596,
+    "std": 0.02027,
+    "sparsity_potential": 0.3931,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "text_model.encoder.layers.4.self_attn.k_proj",
+    "shape": [
+      512,
+      512
+    ],
+    "mean_abs": 0.01585,
+    "std": 0.02006,
+    "sparsity_potential": 0.3932,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "text_model.encoder.layers.6.self_attn.q_proj",
+    "shape": [
+      512,
+      512
+    ],
+    "mean_abs": 0.01567,
+    "std": 0.01978,
+    "sparsity_potential": 0.39345,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "text_model.encoder.layers.5.self_attn.q_proj",
+    "shape": [
+      512,
+      512
+    ],
+    "mean_abs": 0.01562,
+    "std": 0.01981,
+    "sparsity_potential": 0.39876,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "text_model.encoder.layers.7.self_attn.q_proj",
+    "shape": [
+      512,
+      512
+    ],
+    "mean_abs": 0.01534,
+    "std": 0.01937,
+    "sparsity_potential": 0.40128,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "text_model.encoder.layers.6.self_attn.k_proj",
+    "shape": [
+      512,
+      512
+    ],
+    "mean_abs": 0.01527,
+    "std": 0.01928,
+    "sparsity_potential": 0.40408,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "text_model.encoder.layers.7.self_attn.k_proj",
+    "shape": [
+      512,
+      512
+    ],
+    "mean_abs": 0.01504,
+    "std": 0.01895,
+    "sparsity_potential": 0.40734,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "text_model.encoder.layers.5.self_attn.k_proj",
+    "shape": [
+      512,
+      512
+    ],
+    "mean_abs": 0.01521,
+    "std": 0.01925,
+    "sparsity_potential": 0.40815,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "text_model.encoder.layers.8.self_attn.q_proj",
+    "shape": [
+      512,
+      512
+    ],
+    "mean_abs": 0.01507,
+    "std": 0.01908,
+    "sparsity_potential": 0.4101,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "text_model.encoder.layers.8.self_attn.k_proj",
+    "shape": [
+      512,
+      512
+    ],
+    "mean_abs": 0.01476,
+    "std": 0.0186,
+    "sparsity_potential": 0.41525,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "text_model.encoder.layers.9.self_attn.q_proj",
+    "shape": [
+      512,
+      512
+    ],
+    "mean_abs": 0.01431,
+    "std": 0.01818,
+    "sparsity_potential": 0.43011,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "vision_model.encoder.layers.7.self_attn.q_proj",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.01429,
+    "std": 0.01812,
+    "sparsity_potential": 0.43105,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "vision_model.encoder.layers.8.self_attn.q_proj",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.0141,
+    "std": 0.01778,
+    "sparsity_potential": 0.43276,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "text_model.encoder.layers.9.self_attn.k_proj",
+    "shape": [
+      512,
+      512
+    ],
+    "mean_abs": 0.01417,
+    "std": 0.01791,
+    "sparsity_potential": 0.43309,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "text_model.encoder.layers.11.self_attn.out_proj",
+    "shape": [
+      512,
+      512
+    ],
+    "mean_abs": 0.01406,
+    "std": 0.01779,
+    "sparsity_potential": 0.43507,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "vision_model.encoder.layers.6.self_attn.q_proj",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.01407,
+    "std": 0.01782,
+    "sparsity_potential": 0.43597,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "vision_model.encoder.layers.7.self_attn.k_proj",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.01414,
+    "std": 0.01796,
+    "sparsity_potential": 0.43649,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "vision_model.encoder.layers.10.self_attn.q_proj",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.01397,
+    "std": 0.0176,
+    "sparsity_potential": 0.43653,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "BLIP",
+    "layer": "vision_model.encoder.layers.0.self_attn.projection",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.01625,
+    "std": 0.02264,
+    "sparsity_potential": 0.44095,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "vision_model.encoder.layers.10.self_attn.k_proj",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.01379,
+    "std": 0.01737,
+    "sparsity_potential": 0.44112,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "vision_model.encoder.layers.8.self_attn.k_proj",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.01378,
+    "std": 0.0174,
+    "sparsity_potential": 0.4416,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "vision_model.encoder.layers.9.self_attn.q_proj",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.01378,
+    "std": 0.01739,
+    "sparsity_potential": 0.44233,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "vision_model.encoder.layers.5.self_attn.q_proj",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.01393,
+    "std": 0.01774,
+    "sparsity_potential": 0.44344,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "vision_model.encoder.layers.6.self_attn.k_proj",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.01382,
+    "std": 0.01754,
+    "sparsity_potential": 0.44395,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "vision_model.encoder.layers.9.self_attn.k_proj",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.01371,
+    "std": 0.01729,
+    "sparsity_potential": 0.44413,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "text_model.encoder.layers.10.self_attn.q_proj",
+    "shape": [
+      512,
+      512
+    ],
+    "mean_abs": 0.0134,
+    "std": 0.01692,
+    "sparsity_potential": 0.4519,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "vision_model.encoder.layers.4.self_attn.q_proj",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.01382,
+    "std": 0.01779,
+    "sparsity_potential": 0.45609,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "vision_model.encoder.layers.4.self_attn.k_proj",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.01384,
+    "std": 0.01787,
+    "sparsity_potential": 0.45742,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "text_model.encoder.layers.10.self_attn.k_proj",
+    "shape": [
+      512,
+      512
+    ],
+    "mean_abs": 0.01319,
+    "std": 0.01663,
+    "sparsity_potential": 0.45884,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "vision_model.encoder.layers.5.self_attn.k_proj",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.01344,
+    "std": 0.01717,
+    "sparsity_potential": 0.4589,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "vision_model.encoder.layers.11.self_attn.v_proj",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.01313,
+    "std": 0.01656,
+    "sparsity_potential": 0.4608,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "vision_model.encoder.layers.3.self_attn.q_proj",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.01372,
+    "std": 0.01773,
+    "sparsity_potential": 0.46261,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "vision_model.encoder.layers.3.self_attn.k_proj",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.01395,
+    "std": 0.01821,
+    "sparsity_potential": 0.46263,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "text_model.encoder.layers.10.self_attn.v_proj",
+    "shape": [
+      512,
+      512
+    ],
+    "mean_abs": 0.01306,
+    "std": 0.01646,
+    "sparsity_potential": 0.46265,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "text_model.encoder.layers.0.mlp.fc1",
+    "shape": [
+      2048,
+      512
+    ],
+    "mean_abs": 0.01329,
+    "std": 0.01934,
+    "sparsity_potential": 0.46325,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "vision_model.encoder.layers.1.self_attn.k_proj",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.01468,
+    "std": 0.01977,
+    "sparsity_potential": 0.46474,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "vision_model.encoder.layers.10.mlp.fc2",
+    "shape": [
+      768,
+      3072
+    ],
+    "mean_abs": 0.01355,
+    "std": 0.01757,
+    "sparsity_potential": 0.4648,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "vision_model.encoder.layers.1.self_attn.q_proj",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.01451,
+    "std": 0.01946,
+    "sparsity_potential": 0.46604,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "text_model.encoder.layers.1.mlp.fc1",
+    "shape": [
+      2048,
+      512
+    ],
+    "mean_abs": 0.01281,
+    "std": 0.01612,
+    "sparsity_potential": 0.46889,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "vision_model.encoder.layers.11.self_attn.out_proj",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.01275,
+    "std": 0.01613,
+    "sparsity_potential": 0.47329,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "text_model.encoder.layers.2.mlp.fc1",
+    "shape": [
+      2048,
+      512
+    ],
+    "mean_abs": 0.01267,
+    "std": 0.016,
+    "sparsity_potential": 0.47689,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "text_model.encoder.layers.10.self_attn.out_proj",
+    "shape": [
+      512,
+      512
+    ],
+    "mean_abs": 0.0125,
+    "std": 0.01576,
+    "sparsity_potential": 0.48114,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "text_model.encoder.layers.3.mlp.fc1",
+    "shape": [
+      2048,
+      512
+    ],
+    "mean_abs": 0.01249,
+    "std": 0.01576,
+    "sparsity_potential": 0.48267,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "vision_model.encoder.layers.2.self_attn.k_proj",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.01378,
+    "std": 0.01845,
+    "sparsity_potential": 0.48363,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "vision_model.encoder.layers.2.self_attn.q_proj",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.01354,
+    "std": 0.01798,
+    "sparsity_potential": 0.48459,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "text_model.encoder.layers.4.mlp.fc1",
+    "shape": [
+      2048,
+      512
+    ],
+    "mean_abs": 0.01237,
+    "std": 0.01563,
+    "sparsity_potential": 0.48708,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "text_model.encoder.layers.5.mlp.fc1",
+    "shape": [
+      2048,
+      512
+    ],
+    "mean_abs": 0.01229,
+    "std": 0.01554,
+    "sparsity_potential": 0.49014,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "vision_model.encoder.layers.11.self_attn.q_proj",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.01222,
+    "std": 0.01542,
+    "sparsity_potential": 0.49039,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "text_model.encoder.layers.6.mlp.fc1",
+    "shape": [
+      2048,
+      512
+    ],
+    "mean_abs": 0.01218,
+    "std": 0.0154,
+    "sparsity_potential": 0.49326,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "text_model.encoder.layers.11.mlp.fc2",
+    "shape": [
+      512,
+      2048
+    ],
+    "mean_abs": 0.01214,
+    "std": 0.01537,
+    "sparsity_potential": 0.4953,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "text_model.encoder.layers.7.mlp.fc1",
+    "shape": [
+      2048,
+      512
+    ],
+    "mean_abs": 0.01208,
+    "std": 0.01526,
+    "sparsity_potential": 0.49611,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "text_model.encoder.layers.11.mlp.fc1",
+    "shape": [
+      2048,
+      512
+    ],
+    "mean_abs": 0.01202,
+    "std": 0.01518,
+    "sparsity_potential": 0.49819,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "text_model.encoder.layers.10.mlp.fc2",
+    "shape": [
+      512,
+      2048
+    ],
+    "mean_abs": 0.012,
+    "std": 0.01527,
+    "sparsity_potential": 0.50136,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "text_model.encoder.layers.8.mlp.fc1",
+    "shape": [
+      2048,
+      512
+    ],
+    "mean_abs": 0.01191,
+    "std": 0.01502,
+    "sparsity_potential": 0.50141,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "text_model.encoder.layers.9.mlp.fc1",
+    "shape": [
+      2048,
+      512
+    ],
+    "mean_abs": 0.01179,
+    "std": 0.01486,
+    "sparsity_potential": 0.50538,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "vision_model.encoder.layers.11.self_attn.k_proj",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.01178,
+    "std": 0.01491,
+    "sparsity_potential": 0.5078,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "text_model.encoder.layers.9.self_attn.v_proj",
+    "shape": [
+      512,
+      512
+    ],
+    "mean_abs": 0.0117,
+    "std": 0.01479,
+    "sparsity_potential": 0.51025,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "text_model.encoder.layers.10.mlp.fc1",
+    "shape": [
+      2048,
+      512
+    ],
+    "mean_abs": 0.01169,
+    "std": 0.01479,
+    "sparsity_potential": 0.51095,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "text_model.encoder.layers.11.self_attn.q_proj",
+    "shape": [
+      512,
+      512
+    ],
+    "mean_abs": 0.01179,
+    "std": 0.015,
+    "sparsity_potential": 0.51126,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "vision_model.encoder.layers.9.mlp.fc1",
+    "shape": [
+      3072,
+      768
+    ],
+    "mean_abs": 0.0119,
+    "std": 0.0153,
+    "sparsity_potential": 0.51423,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "vision_model.encoder.layers.10.mlp.fc1",
+    "shape": [
+      3072,
+      768
+    ],
+    "mean_abs": 0.01178,
+    "std": 0.01513,
+    "sparsity_potential": 0.51771,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "vision_model.encoder.layers.10.self_attn.v_proj",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.01137,
+    "std": 0.01426,
+    "sparsity_potential": 0.51842,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "vision_model.encoder.layers.9.mlp.fc2",
+    "shape": [
+      768,
+      3072
+    ],
+    "mean_abs": 0.012,
+    "std": 0.01565,
+    "sparsity_potential": 0.51898,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "text_model.encoder.layers.9.mlp.fc2",
+    "shape": [
+      512,
+      2048
+    ],
+    "mean_abs": 0.01148,
+    "std": 0.01454,
+    "sparsity_potential": 0.519,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "vision_model.encoder.layers.10.self_attn.out_proj",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.01135,
+    "std": 0.01426,
+    "sparsity_potential": 0.5193,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "text_model.encoder.layers.11.self_attn.k_proj",
+    "shape": [
+      512,
+      512
+    ],
+    "mean_abs": 0.01152,
+    "std": 0.01475,
+    "sparsity_potential": 0.52414,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "text_model.encoder.layers.9.self_attn.out_proj",
+    "shape": [
+      512,
+      512
+    ],
+    "mean_abs": 0.01133,
+    "std": 0.0144,
+    "sparsity_potential": 0.52689,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "vision_model.encoder.layers.6.mlp.fc1",
+    "shape": [
+      3072,
+      768
+    ],
+    "mean_abs": 0.01146,
+    "std": 0.01468,
+    "sparsity_potential": 0.52721,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "vision_model.encoder.layers.11.mlp.fc1",
+    "shape": [
+      3072,
+      768
+    ],
+    "mean_abs": 0.0113,
+    "std": 0.01434,
+    "sparsity_potential": 0.52752,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "vision_model.encoder.layers.7.mlp.fc1",
+    "shape": [
+      3072,
+      768
+    ],
+    "mean_abs": 0.01141,
+    "std": 0.01457,
+    "sparsity_potential": 0.52776,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "vision_model.encoder.layers.8.mlp.fc2",
+    "shape": [
+      768,
+      3072
+    ],
+    "mean_abs": 0.01137,
+    "std": 0.01469,
+    "sparsity_potential": 0.53553,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "vision_model.encoder.layers.5.mlp.fc1",
+    "shape": [
+      3072,
+      768
+    ],
+    "mean_abs": 0.01121,
+    "std": 0.01434,
+    "sparsity_potential": 0.53556,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "vision_model.encoder.layers.11.mlp.fc2",
+    "shape": [
+      768,
+      3072
+    ],
+    "mean_abs": 0.01117,
+    "std": 0.0143,
+    "sparsity_potential": 0.53773,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "text_model.encoder.layers.8.mlp.fc2",
+    "shape": [
+      512,
+      2048
+    ],
+    "mean_abs": 0.01102,
+    "std": 0.01397,
+    "sparsity_potential": 0.53819,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "text_model.encoder.layers.8.self_attn.v_proj",
+    "shape": [
+      512,
+      512
+    ],
+    "mean_abs": 0.01093,
+    "std": 0.01378,
+    "sparsity_potential": 0.53853,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "vision_model.encoder.layers.9.self_attn.v_proj",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.01081,
+    "std": 0.01357,
+    "sparsity_potential": 0.54072,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "text_model.encoder.layers.8.self_attn.out_proj",
+    "shape": [
+      512,
+      512
+    ],
+    "mean_abs": 0.01076,
+    "std": 0.01356,
+    "sparsity_potential": 0.54446,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "text_model.encoder.layers.5.self_attn.v_proj",
+    "shape": [
+      512,
+      512
+    ],
+    "mean_abs": 0.01068,
+    "std": 0.01342,
+    "sparsity_potential": 0.54598,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "vision_model.encoder.layers.8.mlp.fc1",
+    "shape": [
+      3072,
+      768
+    ],
+    "mean_abs": 0.01098,
+    "std": 0.01406,
+    "sparsity_potential": 0.54601,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "vision_model.encoder.layers.9.self_attn.out_proj",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.01068,
+    "std": 0.01343,
+    "sparsity_potential": 0.54668,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "vision_model.encoder.layers.4.mlp.fc1",
+    "shape": [
+      3072,
+      768
+    ],
+    "mean_abs": 0.01081,
+    "std": 0.01382,
+    "sparsity_potential": 0.55082,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "text_model.encoder.layers.5.self_attn.out_proj",
+    "shape": [
+      512,
+      512
+    ],
+    "mean_abs": 0.01055,
+    "std": 0.01325,
+    "sparsity_potential": 0.55184,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "text_model.encoder.layers.7.self_attn.v_proj",
+    "shape": [
+      512,
+      512
+    ],
+    "mean_abs": 0.01052,
+    "std": 0.01325,
+    "sparsity_potential": 0.55442,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "vision_model.encoder.layers.3.mlp.fc1",
+    "shape": [
+      3072,
+      768
+    ],
+    "mean_abs": 0.01079,
+    "std": 0.01388,
+    "sparsity_potential": 0.55531,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "vision_model.encoder.layers.0.self_attn.k_proj",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.01278,
+    "std": 0.01864,
+    "sparsity_potential": 0.56186,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "text_model.encoder.layers.7.self_attn.out_proj",
+    "shape": [
+      512,
+      512
+    ],
+    "mean_abs": 0.01034,
+    "std": 0.013,
+    "sparsity_potential": 0.56203,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "text_model.encoder.layers.6.self_attn.v_proj",
+    "shape": [
+      512,
+      512
+    ],
+    "mean_abs": 0.01031,
+    "std": 0.01296,
+    "sparsity_potential": 0.56227,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "text_model.encoder.layers.7.mlp.fc2",
+    "shape": [
+      512,
+      2048
+    ],
+    "mean_abs": 0.01035,
+    "std": 0.01314,
+    "sparsity_potential": 0.56716,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "text_model.encoder.layers.3.self_attn.v_proj",
+    "shape": [
+      512,
+      512
+    ],
+    "mean_abs": 0.01021,
+    "std": 0.01286,
+    "sparsity_potential": 0.5673,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "vision_model.encoder.layers.8.self_attn.v_proj",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.01022,
+    "std": 0.01285,
+    "sparsity_potential": 0.56749,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "vision_model.encoder.layers.7.mlp.fc2",
+    "shape": [
+      768,
+      3072
+    ],
+    "mean_abs": 0.01038,
+    "std": 0.01328,
+    "sparsity_potential": 0.5689,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "text_model.encoder.layers.6.self_attn.out_proj",
+    "shape": [
+      512,
+      512
+    ],
+    "mean_abs": 0.01014,
+    "std": 0.01274,
+    "sparsity_potential": 0.56992,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "text_projection",
+    "shape": [
+      512,
+      512
+    ],
+    "mean_abs": 0.01022,
+    "std": 0.01296,
+    "sparsity_potential": 0.57179,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "text_model.encoder.layers.4.self_attn.v_proj",
+    "shape": [
+      512,
+      512
+    ],
+    "mean_abs": 0.01009,
+    "std": 0.01269,
+    "sparsity_potential": 0.57284,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "vision_model.encoder.layers.2.mlp.fc1",
+    "shape": [
+      3072,
+      768
+    ],
+    "mean_abs": 0.01072,
+    "std": 0.01418,
+    "sparsity_potential": 0.57353,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "vision_model.encoder.layers.6.self_attn.v_proj",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.01011,
+    "std": 0.01273,
+    "sparsity_potential": 0.57354,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "vision_model.encoder.layers.7.self_attn.v_proj",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.01009,
+    "std": 0.01271,
+    "sparsity_potential": 0.57396,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "vision_model.encoder.layers.5.self_attn.v_proj",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.01011,
+    "std": 0.0128,
+    "sparsity_potential": 0.57567,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "visual_projection",
+    "shape": [
+      512,
+      768
+    ],
+    "mean_abs": 0.0101,
+    "std": 0.01283,
+    "sparsity_potential": 0.57587,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "vision_model.encoder.layers.8.self_attn.out_proj",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.00999,
+    "std": 0.01257,
+    "sparsity_potential": 0.57701,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "text_model.encoder.layers.3.self_attn.out_proj",
+    "shape": [
+      512,
+      512
+    ],
+    "mean_abs": 0.00997,
+    "std": 0.01255,
+    "sparsity_potential": 0.57803,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "vision_model.encoder.layers.4.self_attn.v_proj",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.0101,
+    "std": 0.01283,
+    "sparsity_potential": 0.57821,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "text_model.encoder.layers.4.self_attn.out_proj",
+    "shape": [
+      512,
+      512
+    ],
+    "mean_abs": 0.00988,
+    "std": 0.01243,
+    "sparsity_potential": 0.58239,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "vision_model.encoder.layers.0.self_attn.q_proj",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.01229,
+    "std": 0.01838,
+    "sparsity_potential": 0.58502,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "vision_model.encoder.layers.6.self_attn.out_proj",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.00973,
+    "std": 0.01225,
+    "sparsity_potential": 0.59006,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "vision_model.encoder.layers.7.self_attn.out_proj",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.00972,
+    "std": 0.01225,
+    "sparsity_potential": 0.59061,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "vision_model.encoder.layers.3.self_attn.v_proj",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.00989,
+    "std": 0.01265,
+    "sparsity_potential": 0.59147,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "text_model.encoder.layers.2.self_attn.v_proj",
+    "shape": [
+      512,
+      512
+    ],
+    "mean_abs": 0.00969,
+    "std": 0.01221,
+    "sparsity_potential": 0.59207,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "vision_model.encoder.layers.5.self_attn.out_proj",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.0097,
+    "std": 0.01223,
+    "sparsity_potential": 0.59331,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "text_model.encoder.layers.6.mlp.fc2",
+    "shape": [
+      512,
+      2048
+    ],
+    "mean_abs": 0.00977,
+    "std": 0.01241,
+    "sparsity_potential": 0.59413,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "vision_model.encoder.layers.2.self_attn.v_proj",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.01011,
+    "std": 0.01326,
+    "sparsity_potential": 0.59436,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "vision_model.encoder.layers.6.mlp.fc2",
+    "shape": [
+      768,
+      3072
+    ],
+    "mean_abs": 0.00976,
+    "std": 0.01249,
+    "sparsity_potential": 0.59686,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "vision_model.encoder.layers.4.self_attn.out_proj",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.00962,
+    "std": 0.01216,
+    "sparsity_potential": 0.59857,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "vision_model.encoder.layers.3.self_attn.out_proj",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.00949,
+    "std": 0.01207,
+    "sparsity_potential": 0.60704,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "vision_model.encoder.layers.1.mlp.fc1",
+    "shape": [
+      3072,
+      768
+    ],
+    "mean_abs": 0.01043,
+    "std": 0.01441,
+    "sparsity_potential": 0.60787,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "text_model.encoder.layers.2.self_attn.out_proj",
+    "shape": [
+      512,
+      512
+    ],
+    "mean_abs": 0.00937,
+    "std": 0.01181,
+    "sparsity_potential": 0.60857,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "text_model.encoder.layers.5.mlp.fc2",
+    "shape": [
+      512,
+      2048
+    ],
+    "mean_abs": 0.00945,
+    "std": 0.01202,
+    "sparsity_potential": 0.61015,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "vision_model.encoder.layers.2.self_attn.out_proj",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.00945,
+    "std": 0.01221,
+    "sparsity_potential": 0.61677,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "text_model.encoder.layers.1.self_attn.v_proj",
+    "shape": [
+      512,
+      512
+    ],
+    "mean_abs": 0.00915,
+    "std": 0.01164,
+    "sparsity_potential": 0.62342,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "vision_model.encoder.layers.5.mlp.fc2",
+    "shape": [
+      768,
+      3072
+    ],
+    "mean_abs": 0.00912,
+    "std": 0.01162,
+    "sparsity_potential": 0.62589,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "text_model.encoder.layers.0.self_attn.v_proj",
+    "shape": [
+      512,
+      512
+    ],
+    "mean_abs": 0.00896,
+    "std": 0.01137,
+    "sparsity_potential": 0.63219,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "text_model.encoder.layers.1.self_attn.out_proj",
+    "shape": [
+      512,
+      512
+    ],
+    "mean_abs": 0.00888,
+    "std": 0.01128,
+    "sparsity_potential": 0.63766,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "text_model.encoder.layers.4.mlp.fc2",
+    "shape": [
+      512,
+      2048
+    ],
+    "mean_abs": 0.00888,
+    "std": 0.01127,
+    "sparsity_potential": 0.63803,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "text_model.encoder.layers.0.self_attn.out_proj",
+    "shape": [
+      512,
+      512
+    ],
+    "mean_abs": 0.00876,
+    "std": 0.01111,
+    "sparsity_potential": 0.64261,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "vision_model.encoder.layers.1.self_attn.v_proj",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.00931,
+    "std": 0.01255,
+    "sparsity_potential": 0.64325,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "vision_model.encoder.layers.0.mlp.fc1",
+    "shape": [
+      3072,
+      768
+    ],
+    "mean_abs": 0.01007,
+    "std": 0.01469,
+    "sparsity_potential": 0.64936,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "vision_model.encoder.layers.0.self_attn.v_proj",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.0091,
+    "std": 0.01238,
+    "sparsity_potential": 0.64984,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "vision_model.encoder.layers.4.mlp.fc2",
+    "shape": [
+      768,
+      3072
+    ],
+    "mean_abs": 0.00861,
+    "std": 0.01097,
+    "sparsity_potential": 0.65322,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "text_model.encoder.layers.3.mlp.fc2",
+    "shape": [
+      512,
+      2048
+    ],
+    "mean_abs": 0.00859,
+    "std": 0.0109,
+    "sparsity_potential": 0.65351,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "vision_model.encoder.layers.1.self_attn.out_proj",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.009,
+    "std": 0.01212,
+    "sparsity_potential": 0.65613,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "vision_model.encoder.layers.3.mlp.fc2",
+    "shape": [
+      768,
+      3072
+    ],
+    "mean_abs": 0.00857,
+    "std": 0.01098,
+    "sparsity_potential": 0.65712,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "vision_model.encoder.layers.2.mlp.fc2",
+    "shape": [
+      768,
+      3072
+    ],
+    "mean_abs": 0.0085,
+    "std": 0.01097,
+    "sparsity_potential": 0.6626,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "vision_model.encoder.layers.0.self_attn.out_proj",
+    "shape": [
+      768,
+      768
+    ],
+    "mean_abs": 0.00901,
+    "std": 0.01262,
+    "sparsity_potential": 0.6662,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "text_model.encoder.layers.1.mlp.fc2",
+    "shape": [
+      512,
+      2048
+    ],
+    "mean_abs": 0.00828,
+    "std": 0.01044,
+    "sparsity_potential": 0.6675,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "text_model.encoder.layers.2.mlp.fc2",
+    "shape": [
+      512,
+      2048
+    ],
+    "mean_abs": 0.00832,
+    "std": 0.01055,
+    "sparsity_potential": 0.6679,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "text_model.encoder.layers.0.mlp.fc2",
+    "shape": [
+      512,
+      2048
+    ],
+    "mean_abs": 0.00782,
+    "std": 0.00989,
+    "sparsity_potential": 0.69434,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "vision_model.encoder.layers.1.mlp.fc2",
+    "shape": [
+      768,
+      3072
+    ],
+    "mean_abs": 0.00792,
+    "std": 0.01038,
+    "sparsity_potential": 0.70109,
+    "sensitivity_tier": "LOW"
+  },
+  {
+    "model": "CLIP",
+    "layer": "vision_model.encoder.layers.0.mlp.fc2",
+    "shape": [
+      768,
+      3072
+    ],
+    "mean_abs": 0.00709,
+    "std": 0.00978,
+    "sparsity_potential": 0.76038,
+    "sensitivity_tier": "LOW"
+  }
+]

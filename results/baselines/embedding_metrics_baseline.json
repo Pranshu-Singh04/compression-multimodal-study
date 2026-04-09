@@ -1,0 +1,10 @@
+{
+  "n_samples": 493,
+  "mean_matched_cosine": 0.3058,
+  "std_matched_cosine": 0.0352,
+  "mean_unmatched_cosine": 0.1514,
+  "std_unmatched_cosine": 0.0406,
+  "alignment_gap": 0.1544,
+  "min_matched": 0.207,
+  "max_matched": 0.4116
+}
