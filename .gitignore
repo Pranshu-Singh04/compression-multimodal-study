@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Virtual environment
 compression_env/
 
@@ -23,3 +24,31 @@ __pycache__/
 *.pyc
 .cache/
 .DS_Store
+=======
+__pycache__/
+*.py[cod]
+*.so
+.Python
+env/
+venv/
+
+data/raw/
+data/processed/
+*.h5
+*.pkl
+
+models/pretrained/
+models/compressed/
+*.bin
+*.safetensors
+
+results/checkpoints/
+*.log
+
+.ipynb_checkpoints/
+
+.vscode/
+.idea/
+
+.DS_Store
+>>>>>>> 5df8ad1d05d9e74a39a2bcc54681b1762f560c4b
